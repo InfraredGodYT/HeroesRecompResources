@@ -1,3 +1,5 @@
 *.h
 # Visual Studio 2015/2017 cache/options directory
 .vs/
+# Local-only overrides (third-party/copyrighted art and music for your own builds). Never commit.
+local/
